@@ -8,8 +8,7 @@
 
 <img src="/public/simplefolio-react-preview.gif">
 
-Feel free to use it as-is or customize it as much as you want. This template was created from scratch and inspired by [Simplefolio](https://github.com/cobidev/simplefolio) by [Jacobo Martinez](https://github.com/cobidev). 
-Simplefolio React uses (roughly) the same portofolio template in React.js.
+Feel free to use it as-is or customize it as much as you want. This template was created from scratch. Simplefolio React uses (roughly) the same portofolio template in React.js.
 
 ---
 
@@ -149,5 +148,6 @@ You will need the following things properly installed on your computer.
 * `npm run lint:js -- --fix`
 
 ### Building
+
 
 *  `npm run build`
